@@ -1,4 +1,4 @@
-# 🧘 Ctrl-Alt-Chill v6
+# 🧘 Ctrl-Alt-Chill
 
 > **Ctrl** 住久坐，**Alt** 换个姿势，**Chill** 一下再出发。
 > 给所有长时间坐着办公的人 —— 颈椎、腰椎、眼睛，都需要定时放个假。
